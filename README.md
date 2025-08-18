@@ -60,6 +60,8 @@ npm run preview
 tallermotos/
 ├── src/
 │   ├── components/     # Componentes Vue
+│   ├── views/          # Vistas de la aplicación
+│   ├── router/         # Configuración del router
 │   ├── App.vue        # Componente principal
 │   ├── main.js        # Punto de entrada
 │   └── style.css      # Estilos con Tailwind
@@ -69,13 +71,16 @@ tallermotos/
 └── package.json       # Dependencias y scripts
 ```
 
-## 🎨 Características del Diseño
+## 🎨 Vistas de la Aplicación
 
-- **Header**: Navegación principal con logo y menú
-- **Hero Section**: Sección principal con mensaje de bienvenida
-- **Servicios**: Grid de servicios ofrecidos (Mantenimiento, Reparación, Personalización)
-- **Footer**: Información de contacto y horarios
-- **Responsive**: Diseño adaptativo para móviles, tablets y desktop
+- **Dashboard**: Vista principal con estadísticas y resumen.
+- **Órdenes de Trabajo**: Gestión de las órdenes de trabajo.
+- **Clientes**: Gestión de los clientes del taller.
+- **Vehículos**: Gestión de los vehículos de los clientes.
+- **Inventario**: Control del inventario de repuestos y productos.
+- **Facturación**: Creación y gestión de facturas.
+- **Reportes**: Visualización de reportes y estadísticas.
+- **Configuración**: Ajustes y configuración de la aplicación.
 
 ## 🔧 Personalización
 

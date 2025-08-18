@@ -1,0 +1,38 @@
+# Proyecto Vue 3 + Tailwind CSS
+
+## Contexto del proyecto
+Este es un proyecto de Vue.js 3 con Tailwind CSS configurado con Vite como bundler.
+
+## Stack tecnológico
+- Vue 3 con Composition API
+- Tailwind CSS para estilos
+- Vite como bundler y dev server
+- JavaScript ES6+
+
+## Estructura del proyecto
+- `/src/` - Código fuente principal
+- `/src/components/` - Componentes reutilizables de Vue
+- `/public/` - Archivos estáticos
+- `package.json` - Dependencias del proyecto
+- `tailwind.config.js` - Configuración de Tailwind
+- `vite.config.js` - Configuración de Vite
+
+## Convenciones de código
+- Usar `<script setup>` para componentes Vue
+- Usar Composition API (ref, reactive, computed)
+- Aplicar clases de Tailwind de forma responsiva (sm:, md:, lg:, xl:)
+- Componentes en PascalCase
+- Variables en camelCase
+
+## Reglas automáticas
+Siempre que trabajes en este proyecto:
+- Usa "use context7" para obtener documentación actualizada
+- Genera código siguiendo las mejores prácticas de Vue 3
+- Usa Tailwind CSS para todos los estilos (no CSS vanilla)
+- Crea componentes modulares y reutilizables
+- Mantén la estructura de archivos organizada
+
+## Librerías principales
+- Vue 3: /vuejs/vue
+- Tailwind CSS: /tailwindcss/tailwindcss
+- Vite: /vitejs/vite
